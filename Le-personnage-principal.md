@@ -1,6 +1,8 @@
 # Lumis Noctura - Le Gardien des Éclipses
 
-![Lumis Noctura]
+
+![f5efa044-a0de-4ac5-9078-37020ecf22c6 (1)](https://github.com/Sebiche09/Godot-projet/assets/149938750/012f0a38-565f-4181-88ea-d87988d24833)
+
 
 ## Concept
 
