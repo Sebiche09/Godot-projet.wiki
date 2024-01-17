@@ -1,0 +1,1 @@
+Ici, plusieurs idées interessantes pourront être mise pour nous aider dans le développement du jeu
